@@ -22,6 +22,25 @@
       href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <style>
+      /* Android app: keep content clear of the status bar and gesture bar */
+      :root {
+        --sat: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+        --sab: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+      }
+      body { padding-top: var(--sat); padding-bottom: var(--sab); }
+      body::before {
+        content: '';
+        position: fixed;
+        top: 0; left: 0; right: 0;
+        height: var(--sat);
+        background: #07080C;
+        z-index: 60;
+        pointer-events: none;
+      }
+      header.sticky { top: var(--sat); }
+      nav.fixed.bottom-0 { height: calc(3.5rem + var(--sab)); padding-bottom: var(--sab); }
+    </style>
   </head>
   <body class="bg-[#07080C] text-[#F4F4F6] antialiased selection:bg-[#E11D48]/30 selection:text-white">
     <div id="root"></div>

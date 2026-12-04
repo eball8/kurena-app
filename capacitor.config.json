@@ -1,0 +1,15 @@
+{
+  "appId": "com.kurenai.app",
+  "appName": "كوريناي",
+  "webDir": "dist",
+  "backgroundColor": "#07080C",
+  "android": {
+    "backgroundColor": "#07080C"
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css",
+      "style": "DARK"
+    }
+  }
+}

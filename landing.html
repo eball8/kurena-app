@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كوريناي — حمّل تطبيق الأنمي والمانجا</title>
+  <meta name="description" content="حمّل تطبيق كوريناي لأندرويد: مشاهدة الأنمي وقراءة المانجا بتصميم سينمائي داكن." />
+  <meta name="theme-color" content="#07080C" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #07080C;
+      --surface: #0F111A;
+      --border: rgba(255, 255, 255, 0.08);
+      --crimson: #E11D48;
+      --crimson-bright: #FF2E54;
+      --text: #F4F4F6;
+      --muted: #A1A6B8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-tap-highlight-color: transparent; }
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(900px 500px at 50% -10%, rgba(225, 29, 72, 0.28), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      font-family: 'IBM Plex Sans Arabic', 'Cairo', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+      line-height: 1.7;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 56px 20px 40px; text-align: center; }
+    .logo {
+      width: 96px; height: 96px; margin: 0 auto 24px;
+      border-radius: 24px;
+      background: linear-gradient(145deg, var(--crimson-bright), #9F1239);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 44px; color: #fff;
+      box-shadow: 0 18px 50px rgba(225, 29, 72, 0.35);
+    }
+    h1 { font-family: 'Cairo', sans-serif; font-size: 40px; font-weight: 800; line-height: 1.25; margin-bottom: 12px; }
+    h1 span { color: var(--crimson-bright); }
+    .lead { color: var(--muted); font-size: 18px; max-width: 520px; margin: 0 auto 32px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 56px; padding: 0 36px;
+      background: var(--crimson); color: #fff; text-decoration: none;
+      border-radius: 14px; font-family: 'Cairo', sans-serif; font-size: 19px; font-weight: 700;
+      box-shadow: 0 12px 34px rgba(225, 29, 72, 0.4);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { background: var(--crimson-bright); }
+    .btn:active { transform: scale(0.97); }
+    .small { margin-top: 14px; font-size: 13px; color: var(--muted); }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin: 56px 0 40px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px 16px; }
+    .card .ic { font-size: 28px; margin-bottom: 8px; }
+    .card h3 { font-family: 'Cairo', sans-serif; font-size: 17px; margin-bottom: 4px; }
+    .card p { color: var(--muted); font-size: 14px; }
+    .steps { text-align: right; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px 24px; }
+    .steps h2 { font-family: 'Cairo', sans-serif; font-size: 18px; margin-bottom: 10px; }
+    .steps ol { padding-right: 22px; color: var(--muted); font-size: 15px; }
+    .steps li { margin-bottom: 6px; }
+    footer { margin-top: 36px; font-size: 12px; color: #6C7287; }
+    @media (max-width: 480px) { h1 { font-size: 32px; } .wrap { padding-top: 40px; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="logo" aria-hidden="true">ك</div>
+    <h1>أنمي ومانجا في <span>جيبك</span></h1>
+    <p class="lead">كوريناي تطبيق أندرويد لمشاهدة الأنمي وقراءة المانجا المترجمة، بتصميم سينمائي داكن وتجربة عربية متكاملة.</p>
+
+    <a class="btn" href="https://github.com/eball8/kurena-app/releases/latest/download/kurenai.apk" download>
+      <span aria-hidden="true">⬇</span>
+      <span>تنزيل التطبيق لأندرويد</span>
+    </a>
+    <p class="small">ملف APK مجاني · يعمل على أندرويد 7 وما فوق</p>
+
+    <section class="features" aria-label="مميزات التطبيق">
+      <div class="card"><div class="ic" aria-hidden="true">🎬</div><h3>أنمي</h3><p>حلقات مترجمة بجودة عالية</p></div>
+      <div class="card"><div class="ic" aria-hidden="true">📖</div><h3>مانجا</h3><p>فصول جاهزة للقراءة في أي وقت</p></div>
+      <div class="card"><div class="ic" aria-hidden="true">🔖</div><h3>مكتبتك</h3><p>احفظ أعمالك وتابع من حيث توقفت</p></div>
+    </section>
+
+    <section class="steps" aria-label="طريقة التثبيت">
+      <h2>طريقة التثبيت</h2>
+      <ol>
+        <li>اضغط زر التنزيل وانتظر انتهاء تحميل الملف.</li>
+        <li>افتح الملف من إشعارات التنزيل أو من تطبيق «الملفات».</li>
+        <li>إذا ظهر تنبيه، اسمح بالتثبيت من هذا المصدر ثم اضغط «تثبيت».</li>
+      </ol>
+    </section>
+
+    <footer>© كوريناي</footer>
+  </main>
+</body>
+</html>
